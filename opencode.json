@@ -1,0 +1,17 @@
+{
+  "providers": {
+    "cloudru": {
+      "name": "Cloud.ru",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://foundation-models.api.cloud.ru/v1"
+      },
+      "models": {
+        "gigachat4": {
+          "name": "GigaChat 4 708B",
+          "modelID": "GigaChat/GigaChat-4-708B-A41"
+        }
+      }
+    }
+  }
+}
